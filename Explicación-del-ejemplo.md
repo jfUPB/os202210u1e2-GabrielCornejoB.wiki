@@ -7,3 +7,5 @@ La clase COACH cuenta con una lista de jugadores (los cuales son los que actualm
 La clase PLAYER contaba con la implementación del método Update() que tiene por ser un OBSERVER y además cuenta con un atributo para definir su rol inicial (si es un Delantero, un Mediocampista o un defensa) y otro atributo para definir en que punto de la cancha se encuentra actualmente (Si se encuentra arriba, o por el medio campo, o si atrás cerca de su portería). El atributo de rol no cambia nunca, pero el atributo de posición va cambiando después de su implementación del update (cuando el entrenador le da una orden).
 
 En el `main.c` tenemos un ejemplo de como se usaría el programa. Primero creamos las instancias de los jugadores y el entrenador, los vamos agregando a la lista del entrenador, mostramos en que posición está y cambiamos la estrategia constantemente, de esta forma podemos ver el correcto funcionamiento del programa, las ordenes y los cambios de posición. (Mirar `output.txt` para ver el resultado del main)
+
+[output.txt](https://github.com/jfUPB/os202210u1e2-GabrielCornejoB/files/8191134/output.txt)
