@@ -15,19 +15,19 @@ En este ejemplo, los jugadores que estén en la lista siempre estarán pendiente
 
 Para toda la lógica de las posiciones, los roles y las estrategias utilicé enums, los cuales son un tipo de listas que me permiten representar ints por medio de identificadores, utilicé los siguientes:
 
-**enum Estrategias:**
+`enum Estrategias`:
 * ULTRA_OFFENSIVE = 0
 * OFFENSIVE = 1
 * BALANCED = 2
 * DEFFENSIVE = 3
 * DEFFENSIVE = 4
 
-**enum Roles:**
+`enum Roles`:
 * STRIKER = 0
 * MIDFIELDER = 1
 * DEFENDER = 2
 
-**enum Posiciones:**
+`enum Posiciones`:
 * UP = 0
 * MID = 1
 * DOWN = 2
